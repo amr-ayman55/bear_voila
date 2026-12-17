@@ -1,0 +1,4 @@
+fastai==2.8.12
+voila
+ipywidgets
+pillow
